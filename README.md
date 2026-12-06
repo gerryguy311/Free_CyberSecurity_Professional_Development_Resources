@@ -441,6 +441,7 @@ _The follow channels I'm not a member of and cuarted but have not validated thei
 
 ## References/Tools/Cheat Sheets
 
+* [CISA KEV and NVD CVE Vulnerability MCP](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Free MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE records.
 **Malware Analysis**
 * VirusTotal - Analyze suspicious files and URLs to detect types of malware, automatically share them with the security community https://www.virustotal.com/gui/
 
